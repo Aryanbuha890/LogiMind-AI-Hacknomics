@@ -1,6 +1,4 @@
 # Secrets & Local Configurations
-.env
-.env.local
 .env.*.local
 *.env
 Backend/what_if_simulator/.env
@@ -45,3 +43,5 @@ Backend/what_if_simulator/static/processed_temp/
 LogiMind AI.pdf
 
 Backend/PPE detection.v2i.yolov11/
+config.bat
+node_modules
